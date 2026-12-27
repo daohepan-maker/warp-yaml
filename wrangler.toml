@@ -2,6 +2,10 @@ name = "warp-yaml"
 main = "_worker.js"
 compatibility_date = "2024-11-06"
 workers_dev = true
+keep_vars = true
+
+[vars]
+ADMIN_RAW_BASE = "https://cdn.jsdelivr.net/gh/daohepan-maker/warp-yaml@main/admin/"
 
 [[kv_namespaces]]
 binding = "KV"
