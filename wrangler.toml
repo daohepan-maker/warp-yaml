@@ -5,7 +5,7 @@ workers_dev = true
 
 [[kv_namespaces]]
 binding = "KV"
-id = "15f3c0419430447fa2d409526552c50a"
+id = "ad8a4f4166444788a8e9b560e44a1a12"
 
 [triggers]
 crons = ["0 3 * * *"]
